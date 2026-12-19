@@ -1,8 +1,8 @@
 import os
 
 ENTRY = (
-    "Sorry, the office revolving door spun me back out "
-    "twice for insufficient enthusiasm."
+    "Sorry, I was early, panicked, went home to check I hadn't "
+    "forgotten anything, and forgot to come back."
 )
 
 
